@@ -1,0 +1,14 @@
+{
+  "name": "sportystyle-semana6",
+  "version": "1.0.0",
+  "description": "Mini tienda virtual segura SportyStyle",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "devcert": "^1.2.3",
+    "express": "^4.18.2",
+    "selfsigned": "^5.5.0"
+  }
+}

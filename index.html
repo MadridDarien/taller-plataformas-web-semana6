@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SportyStyle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+
+<nav class="navbar">
+<h1>SPORTYSTYLE</h1>
+
+<div class="menu">
+<span>INICIO</span>
+<span>PRODUCTOS</span>
+<span>PLANES</span>
+<span>CONTACTO</span>
+</div>
+</nav>
+
+<div class="hero-content">
+<h2>TIENDA DEPORTIVA ONLINE</h2>
+<p>Ropa y accesorios para entrenar con estilo</p>
+
+<button id="login-btn">Iniciar Sesión</button>
+<button id="logout-btn">Cerrar Sesión</button>
+</div>
+
+</header>
+
+<section class="productos">
+
+<div class="producto">
+<img src="img/camiseta.avif" class="img-producto">
+<h2>Camiseta Deportiva</h2>
+<p>$19.990</p>
+<button onclick="agregarCarrito('Camiseta Deportiva',19990)">
+Agregar al carrito
+</button>
+</div>
+
+<div class="producto">
+<img src="img/pantalon.jpg" class="img-producto">
+<h2>Pantalón Deportivo</h2>
+<p>$24.990</p>
+<button onclick="agregarCarrito('Pantalón Deportivo',24990)">
+Agregar al carrito
+</button>
+</div>
+
+<div class="producto">
+<img src="img/botella.avif" class="img-producto">
+<h2>Botella Fitness</h2>
+<p>$9.990</p>
+<button onclick="agregarCarrito('Botella Fitness',9990)">
+Agregar al carrito
+</button>
+</div>
+
+</section>
+
+<section class="carrito">
+<h2>Carrito de Compras</h2>
+
+<div id="lista-carrito"></div>
+
+<p id="total">Total: $0</p>
+
+<button onclick="vaciarCarrito()">Vaciar carrito</button>
+
+<a href="checkout.html">
+<button>Ir al pago</button>
+</a>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
